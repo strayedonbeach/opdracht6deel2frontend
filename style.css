@@ -1,0 +1,27 @@
+body {
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+}
+
+.card {
+    background-color: lightblue;
+    min-height: 180px;
+}
+
+.card:hover {
+    background-color: lightskyblue;
+}
+
+nav a {
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    margin-top: auto;
+}
