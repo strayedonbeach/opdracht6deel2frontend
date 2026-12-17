@@ -1,0 +1,22 @@
+1. Wat doet getElementById("productGrid")?
+
+Het zoekt in de HTML het element met het id "productGrid".
+Op mijn pagina is dat de div waar alle productkaarten in staan.
+
+2. Waar haalt selectedColumns zijn waarde vandaan?
+
+De waarde komt uit columnSelect.value.
+Als ik in de dropdown 3 kolommen kies, krijgt selectedColumns
+de waarde 3.
+
+3. Waarom verwijdert de functie eerst de bestaande row-cols-md-*-classes?
+
+Omdat anders de oude en de nieuwe classes tegelijk op de grid
+staan. Hierdoor kan het verkeerde aantal kolommen worden getoond.
+Daarom verwijder ik eerst de oude classes en voeg ik daarna
+de nieuwe class toe.
+
+4. Welke class zorgt ervoor dat de grid op mobiel één kolom heeft?
+
+De class row-cols-1 zorgt ervoor dat de producten op mobiel
+in één kolom onder elkaar staan.

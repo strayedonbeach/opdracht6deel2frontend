@@ -44,9 +44,18 @@
             <main id="producten" class="col-12 col-lg-9">
                 <h2>Producten</h2>
 
-                <div class="row g-3">
+                <div class="d-none d-md-block mb-3">
+                    <label for="columnSelect" class="form-label">Aantal productkolommen</label>
+                    <select id="columnSelect" class="form-select w-auto">
+                        <option value="2" selected>2 kolommen</option>
+                        <option value="3">3 kolommen</option>
+                        <option value="4">4 kolommen</option>
+                    </select>
+                </div>
 
-                    <article class="col-12 col-md-6 col-lg-4">
+                <div id="productGrid" class="row row-cols-1 row-cols-md-2 g-3 mt-0">
+
+                    <article class="col">
                         <div class="card p-3 h-100">
                             <h3>Toetsenbord</h3>
                             <p>Gaming toetsenbord met RGB.</p>
@@ -54,7 +63,7 @@
                         </div>
                     </article>
 
-                    <article class="col-12 col-md-6 col-lg-4">
+                    <article class="col">
                         <div class="card p-3 h-100">
                             <h3>Muis</h3>
                             <p>Draadloze gaming muis.</p>
@@ -62,7 +71,7 @@
                         </div>
                     </article>
 
-                    <article class="col-12 col-md-6 col-lg-4">
+                    <article class="col">
                         <div class="card p-3 h-100">
                             <h3>Headset</h3>
                             <p>Gaming headset met microfoon.</p>
@@ -70,7 +79,7 @@
                         </div>
                     </article>
 
-                    <article class="col-12 col-md-6 col-lg-4">
+                    <article class="col">
                         <div class="card p-3 h-100">
                             <h3>Monitor</h3>
                             <p>144Hz gaming monitor.</p>
@@ -78,7 +87,7 @@
                         </div>
                     </article>
 
-                    <article class="col-12 col-md-6 col-lg-4">
+                    <article class="col">
                         <div class="card p-3 h-100">
                             <h3>Controller</h3>
                             <p>Draadloze gaming controller.</p>
@@ -86,7 +95,7 @@
                         </div>
                     </article>
 
-                    <article class="col-12 col-md-6 col-lg-4">
+                    <article class="col">
                         <div class="card p-3 h-100">
                             <h3>Muismat</h3>
                             <p>Grote gaming muismat.</p>
@@ -103,6 +112,25 @@
     <footer id="contact" class="bg-dark text-white text-center p-4">
         <p>GameShop - Gemaakt door Zakariya</p>
     </footer>
+
+    <script>
+        const columnSelect = document.getElementById("columnSelect");
+        const productGrid = document.getElementById("productGrid");
+
+        function updateProductColumns() {
+            const selectedColumns = columnSelect.value;
+
+            productGrid.classList.remove(
+                "row-cols-md-2",
+                "row-cols-md-3",
+                "row-cols-md-4"
+            );
+
+            productGrid.classList.add("row-cols-md-" + selectedColumns);
+        }
+
+        columnSelect.addEventListener("change", updateProductColumns);
+    </script>
 
 </body>
 </html>
